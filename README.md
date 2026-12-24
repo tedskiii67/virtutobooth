@@ -1,5 +1,7 @@
 # ✦ virtutobooth ✦
 
+🇮🇩 Bahasa Indonesia · [🇬🇧 English](README.en.md)
+
 Photobooth & photostrip online dengan vibe dreamy Y2K / CRT. Foto 4 pose satu per satu, kasih 15 filter, stiker die-cut, terus simpan jadi photostrip.
 
 Semuanya jalan **di komputer kamu sendiri**: kamera, filter, dan foto nggak dikirim ke server mana pun.
@@ -167,20 +169,3 @@ Lalu buka `http://localhost:3000` seperti biasa. `npm run build` cukup dijalanka
 - Kamera, filter, stiker, dan hasil foto semuanya diproses **di browser kamu sendiri**.
 - Nggak ada server, akun, atau database. Foto **nggak dikirim ke mana pun**.
 - Foto cuma tersimpan kalau kamu sendiri klik **save**, dan langsung masuk ke folder Downloads kamu.
-
----
-
-## Buat yang ngerti coding
-
-- Next.js 16 (App Router, Turbopack), React 19, Tailwind CSS v4, TypeScript.
-- Filter: satu pass WebGL shader (`src/lib/renderer.ts`, preset di `src/lib/presets.ts`).
-- Stiker die-cut digambar dengan Canvas 2D (`src/lib/stickers.ts`, `src/lib/overlays.ts`).
-- Susun photostrip: `src/lib/strip.ts`.
-- Halaman: landing scrollytelling (`src/components/Scrolly.tsx`), booth (`src/components/Booth.tsx`), background ruangan CRT (`src/components/CRTBackdrop.tsx`).
-
-| Perintah | Fungsi |
-| --- | --- |
-| `npm run dev` | server development (auto-refresh waktu kode diubah) |
-| `npm run build` | build versi production |
-| `npm run start` | jalankan hasil build |
-| `npm run lint` | cek kode dengan ESLint |
