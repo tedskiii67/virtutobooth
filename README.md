@@ -1,171 +1,122 @@
-# ✦ virtutobooth ✦
+# virtutobooth
 
-🇮🇩 Bahasa Indonesia · [🇬🇧 English](README.en.md)
+Bahasa Indonesia · [English](README.en.md)
 
-Photobooth & photostrip online dengan vibe dreamy Y2K / CRT. Foto 4 pose satu per satu, kasih 15 filter, stiker die-cut, terus simpan jadi photostrip.
+Photobooth dan photostrip online dengan nuansa Y2K / CRT. Ambil 4 foto satu per satu, pilih dari 15 filter, tambahkan stiker, lalu simpan sebagai photostrip.
 
-Semuanya jalan **di komputer kamu sendiri**: kamera, filter, dan foto nggak dikirim ke server mana pun.
+Semua proses berjalan di komputer kamu sendiri. Kamera, filter, dan foto tidak dikirim ke server mana pun.
 
----
+## Kebutuhan
 
-## Panduan install (buat yang belum pernah ngoding)
+- Node.js versi 20.9 atau lebih baru
+- Browser modern (Chrome, Edge, Safari, atau Firefox)
+- Kamera (opsional, foto juga bisa di-upload)
 
-Tenang, nggak perlu ngerti coding. Ikuti langkahnya pelan-pelan dari atas ke bawah. Ini cuma perlu dilakukan **sekali**. Setelah itu, buat buka lagi cukup lihat bagian [Buka lagi lain kali](#buka-lagi-lain-kali).
+## Instalasi
 
-Total waktunya sekitar 10–15 menit, kebanyakan nunggu download.
+### 1. Install Node.js
 
-### Langkah 1: Install Node.js
+Download versi LTS dari [nodejs.org](https://nodejs.org), jalankan installer-nya dengan pengaturan default, lalu restart komputer.
 
-Node.js itu program yang dibutuhkan buat menjalankan website ini di komputer kamu.
+### 2. Siapkan folder project
 
-1. Buka **https://nodejs.org**
-2. Klik tombol download yang ada tulisan **LTS** (versi yang paling stabil).
-3. Buka file yang ke-download, lalu klik **Next / Continue** terus sampai selesai. Semua pilihan biarkan default.
-4. Kalau sudah selesai, **restart komputer** (biar aman).
+Download project ini dari GitHub lewat tombol Code, lalu Download ZIP. Extract file ZIP-nya ke tempat yang mudah ditemukan, misalnya Desktop.
 
-> Versi minimal yang dibutuhkan: Node.js **20.9** atau lebih baru. Versi LTS dari website pasti udah lebih baru dari ini.
+Pastikan di dalam folder tersebut ada file `package.json`.
 
-### Langkah 2: Siapkan folder virtutobooth
+### 3. Buka terminal di folder project
 
-Kamu butuh folder project ini di komputer.
+Windows: buka folder project di File Explorer, klik kolom alamat di bagian atas, ketik `cmd`, lalu tekan Enter.
 
-- **Kalau kamu dapat file ZIP:** klik kanan → **Extract All** (Windows) atau klik dua kali (Mac). Taruh folder hasilnya di tempat yang gampang dicari, misalnya di **Desktop**.
-- **Kalau dari GitHub:** klik tombol hijau **Code** → **Download ZIP**, lalu extract seperti di atas.
+Mac: klik kanan folder project di Finder, pilih Services, lalu New Terminal at Folder. Kalau pilihan itu tidak ada, buka aplikasi Terminal, ketik `cd ` (dengan spasi), seret folder project ke jendela Terminal, lalu tekan Enter.
 
-Pastikan di dalam folder itu ada file bernama `package.json`. Kalau nggak ketemu, kemungkinan ada folder di dalam folder: buka satu tingkat lagi.
-
-### Langkah 3: Buka Terminal di folder itu
-
-Terminal itu jendela tempat kita ngetik perintah. Jangan takut, kita cuma butuh 2–3 perintah.
-
-**Windows**
-1. Buka folder virtutobooth di File Explorer (yang ada `package.json`-nya).
-2. Klik kolom alamat di atas (yang ada tulisan lokasi foldernya), hapus isinya, ketik `cmd`, lalu tekan **Enter**.
-3. Akan muncul jendela hitam. Itu terminalnya, dan dia udah otomatis ada di folder yang benar.
-
-**Mac**
-1. Buka **Finder**, cari folder virtutobooth.
-2. Klik kanan foldernya → **Services** → **New Terminal at Folder**.
-   (Kalau pilihan itu nggak ada: buka aplikasi **Terminal**, ketik `cd ` (pakai spasi setelah `cd`), lalu **seret folder virtutobooth ke jendela Terminal**, dan tekan **Enter**.)
-
-**Cek Node.js udah ke-install:** ketik perintah ini di terminal lalu tekan Enter:
+Cek apakah Node.js sudah terpasang:
 
 ```bash
 node -v
 ```
 
-Kalau muncul angka versi (contohnya `v24.11.0`), aman. Kalau muncul error "not recognized" atau "command not found", balik ke Langkah 1 dan pastikan sudah restart komputer.
+Kalau muncul nomor versi, Node.js sudah siap.
 
-### Langkah 4: Download bahan-bahannya (sekali aja)
-
-Ketik ini lalu tekan **Enter**:
+### 4. Install dependencies
 
 ```bash
 npm install
 ```
 
-Ini akan download semua yang dibutuhkan website. Tunggu sampai selesai dan tulisan berhenti bergerak (bisa 1–5 menit tergantung internet). Kalau ada tulisan kuning `warn`, itu normal dan bisa diabaikan.
+Cukup dijalankan sekali. Prosesnya sekitar 1 sampai 5 menit tergantung koneksi internet. Pesan `warn` berwarna kuning bisa diabaikan.
 
-### Langkah 5: Jalankan websitenya
-
-Ketik ini lalu tekan **Enter**:
+### 5. Jalankan
 
 ```bash
 npm run dev
 ```
 
-Tunggu sampai muncul tulisan kurang lebih seperti ini:
-
-```text
-▲ Next.js
-- Local:   http://localhost:3000
-✓ Ready
-```
-
-### Langkah 6: Buka di browser
-
-Buka **Chrome**, **Edge**, **Safari**, atau **Firefox**, lalu ketik di kolom alamat:
+Tunggu sampai muncul tulisan `Ready`, lalu buka alamat berikut di browser:
 
 ```text
 http://localhost:3000
 ```
 
-Selesai! 🎉 Halaman pertama itu landing page. Scroll ke bawah atau klik **try it for yourself** buat masuk ke photobooth. Waktu browser minta izin kamera, klik **Allow / Izinkan**.
+Klik "try it for yourself" untuk masuk ke photobooth, lalu izinkan akses kamera saat browser memintanya.
 
-> ⚠️ **Jangan tutup jendela terminal** selama kamu masih pakai websitenya. Terminal itu "mesin"-nya. Kalau ditutup, websitenya ikut mati.
+Biarkan jendela terminal tetap terbuka selama website dipakai. Untuk mematikan, klik jendela terminal lalu tekan Ctrl + C.
 
-### Langkah 7: Matikan kalau sudah selesai
+## Menjalankan lagi
 
-Klik jendela terminal, lalu tekan **Ctrl + C** (Windows maupun Mac). Setelah itu boleh ditutup.
+Tidak perlu install ulang. Buka terminal di folder project, jalankan `npm run dev`, lalu buka `http://localhost:3000`.
 
----
+## Cara pakai
 
-## Buka lagi lain kali
+1. Pilih filter di panel kanan. Bisa satu filter untuk semua foto (whole strip) atau berbeda untuk tiap foto (#1 sampai #4).
+2. Tekan tombol SHOOT atau Spasi. Setelah hitung mundur dan foto diambil, pilih keep atau retake. Ulangi sampai 4 foto.
+3. Tambahkan stiker, atur effects, dan ganti layout atau warna frame.
+4. Klik "view strip", lalu "save photostrip" untuk menyimpan.
 
-Nggak perlu install ulang. Cukup:
+Tanpa kamera, gunakan tombol upload untuk memakai foto dari komputer.
 
-1. Buka terminal di folder virtutobooth (seperti **Langkah 3**).
-2. Ketik `npm run dev` lalu Enter.
-3. Buka `http://localhost:3000` di browser.
+## Troubleshooting
 
----
+`node` atau `npm` tidak dikenali
+Node.js belum terpasang atau komputer belum di-restart. Ulangi langkah 1, restart, lalu buka terminal baru.
 
-## Cara pakai singkat
+Windows: error "running scripts is disabled"
+Gunakan Command Prompt (`cmd`), bukan PowerShell.
 
-1. Di halaman booth, pilih **filter** di panel kanan. Bisa satu filter buat semua foto (**whole strip**) atau beda tiap foto (**#1–#4**).
-2. Tekan tombol pink **SHOOT** (atau **Spasi**). Hitung mundur, jepret, lalu pilih **✓ keep** atau **↻ retake**. Ulangi sampai 4 foto.
-3. Tambah **stiker**, atur **effects**, ganti **layout** (strip, grid, polaroid), dan warna **frame**.
-4. Klik **view strip →**, lalu **⤓ save photostrip** buat menyimpan ke komputer.
+`npm install` gagal
+Cek koneksi internet lalu jalankan ulang. Kalau masih gagal, hapus folder `node_modules` lalu jalankan `npm install` lagi.
 
-Nggak punya kamera? Klik **⇪ upload** buat pakai foto dari komputer.
+"Port 3000 is in use"
+Masih ada terminal lain yang menjalankan website ini. Matikan dengan Ctrl + C, atau buka alamat lain yang ditampilkan di terminal (misalnya `http://localhost:3001`).
 
----
+Kamera tidak muncul
+- Pastikan akses kamera diizinkan. Kalau sempat ditolak, klik ikon gembok di kolom alamat browser, izinkan kamera, lalu refresh.
+- Tutup aplikasi lain yang sedang memakai kamera, seperti Zoom, Google Meet, atau OBS.
+- Di Mac, buka System Settings, Privacy & Security, Camera, lalu pastikan browser kamu dicentang.
+- Pastikan alamat yang dibuka adalah `http://localhost:3000`.
 
-## Kalau ada masalah
-
-**`node` / `npm` "is not recognized" atau "command not found"**
-Node.js belum ke-install atau komputer belum di-restart. Ulangi Langkah 1, restart, lalu buka terminal baru.
-
-**Windows: muncul error merah soal "running scripts is disabled"**
-Pakai **Command Prompt** (`cmd`) seperti di Langkah 3, jangan PowerShell.
-
-**`npm install` gagal / error jaringan**
-Cek internet, lalu coba lagi `npm install`. Kalau masih gagal, hapus folder `node_modules` di dalam folder virtutobooth, lalu ulangi `npm install`.
-
-**Tulisan "Port 3000 is in use"**
-Biasanya masih ada terminal lain yang menjalankan website ini. Tutup terminal itu (Ctrl + C), atau buka saja alamat lain yang ditunjukkan terminal (misalnya `http://localhost:3001`).
-
-**Kamera nggak muncul / "NO SIGNAL"**
-- Pastikan kamu klik **Allow** waktu diminta izin kamera. Kalau terlanjur klik Block, klik ikon gembok/kamera di kolom alamat browser → izinkan kamera → refresh halaman.
-- Tutup aplikasi lain yang lagi pakai kamera (Zoom, Google Meet, FaceTime, OBS, dll).
-- **Mac:** buka **System Settings → Privacy & Security → Camera**, pastikan browser kamu dicentang.
-- Pastikan alamatnya `http://localhost:3000`, bukan alamat lain.
-
-**Mau buka dari HP lewat WiFi yang sama?**
-`npm run dev` cuma bisa dibuka dari komputer itu sendiri. Buat dibuka dari HP, matikan dulu (Ctrl + C), lalu jalankan versi "jadi":
+Membuka dari HP di WiFi yang sama
+`npm run dev` hanya bisa diakses dari komputer itu sendiri. Untuk diakses dari HP, matikan server lalu jalankan:
 
 ```bash
 npm run build
 npm run start
 ```
 
-Di HP (yang tersambung ke WiFi yang sama), buka alamat **Network** yang muncul di terminal, contohnya `http://192.168.1.5:3000`.
-Catatan: lewat alamat seperti itu, browser HP **nggak mengizinkan kamera**, karena kamera cuma boleh di `localhost` atau situs `https`. Di HP tetap bisa pakai tombol **⇪ upload** buat foto dari galeri.
+Buka alamat Network yang muncul di terminal (contoh: `http://192.168.1.5:3000`) dari HP. Lewat alamat seperti ini browser HP tidak mengizinkan kamera, karena kamera hanya bisa dipakai di `localhost` atau situs `https`. Tombol upload tetap bisa dipakai.
 
-**Kerasa berat / patah-patah**
-Coba versi yang lebih ringan (versi "jadi", bukan versi buat ngoding):
+Terasa berat
+Jalankan versi production yang lebih ringan:
 
 ```bash
 npm run build
 npm run start
 ```
 
-Lalu buka `http://localhost:3000` seperti biasa. `npm run build` cukup dijalankan sekali (ulangi hanya kalau kodenya diubah).
-
----
+Lalu buka `http://localhost:3000`. `npm run build` cukup dijalankan sekali, dan perlu diulang hanya kalau kodenya berubah.
 
 ## Privasi
 
-- Kamera, filter, stiker, dan hasil foto semuanya diproses **di browser kamu sendiri**.
-- Nggak ada server, akun, atau database. Foto **nggak dikirim ke mana pun**.
-- Foto cuma tersimpan kalau kamu sendiri klik **save**, dan langsung masuk ke folder Downloads kamu.
+- Kamera, filter, stiker, dan foto diproses langsung di browser.
+- Tidak ada server, akun, atau database. Foto tidak dikirim ke mana pun.
+- Foto hanya tersimpan saat kamu menekan save, dan langsung masuk ke folder Downloads.
